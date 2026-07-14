@@ -1,0 +1,2 @@
+-falta configurar para que el front no acepte la venta, si la cantidad no es valida
+
